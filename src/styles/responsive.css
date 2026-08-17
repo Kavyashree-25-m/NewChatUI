@@ -1,0 +1,49 @@
+@media (max-width: 760px) {
+  .page {
+    padding: 28px 16px;
+  }
+
+  .form-grid,
+  .profile-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .form-card,
+  .intro-card,
+  .question-card,
+  .auth-card,
+  .result-card {
+    padding: 22px;
+  }
+
+  .hero {
+    padding-top: 30px;
+  }
+
+  .hero > p {
+    font-size: 16px;
+  }
+
+  .hero-actions,
+  .result-actions,
+  .assessment-actions {
+    flex-direction: column;
+  }
+
+  .hero-actions a,
+  .hero-actions .button,
+  .result-actions a,
+  .result-actions .button,
+  .assessment-actions .button {
+    width: 100%;
+  }
+
+  .assessment-actions {
+    flex-direction: column-reverse;
+  }
+
+  .page-heading {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
